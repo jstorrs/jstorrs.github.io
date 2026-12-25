@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>MR QA tools</title>
+<style>
+/* Colours and font from theme.css in mr-qa-common's web-kit. */
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 100 700; src: url('ibm-plex-sans-latin-wght-normal.woff2') format('woff2'); }
+:root { --bg: #f3f5f7; --panel: #fff; --raise: #dde8ee; --line: #d3dadf; --ink: #12191e; --mute: #51606a; --accent: #0b6787; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111518; --panel: #171c20; --raise: #263038; --line: #2a3238; --ink: #e6ebee; --mute: #9daab3; --accent: #5cc8e8; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 'IBM Plex Sans', system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 48px 20px; }
+h1 { margin: 0 0 24px; font-size: 24px; line-height: 1.3; font-weight: 600; }
+ul { margin: 0; padding: 0; list-style: none; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+li + li { border-top: 1px solid var(--line); }
+li a { display: block; padding: 14px 20px; color: var(--mute); text-decoration: none; }
+li a:hover { background: var(--raise); }
+li a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+strong { display: block; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+p { margin: 20px 0 0; color: var(--mute); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<h1>MR QA tools</h1>
+<ul>
+<li><a href="/acr-mr-qa/app/"><strong>ACR MRI phantom QA</strong>Measures scans of the Large and Medium ACR phantoms</a></li>
+<li><a href="/fmri-qa/app/"><strong>fMRI phantom QA</strong>Signal stability over a phantom time series</a></li>
+</ul>
+<p>Each tool runs in your browser. The files you open stay on your computer.</p>
+</main>
+</body>
+</html>
